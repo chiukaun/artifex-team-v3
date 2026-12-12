@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Agent",
+      "WebSearch",
+      "WebFetch",
+      "Bash(python3 ../bin/ticket.py:*)",
+      "Bash(python ../bin/ticket.py:*)",
+      "Bash(date)",
+      "Bash(date:*)",
+      "Bash(ls:*)"
+    ],
+    "additionalDirectories": [
+      ".."
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "date '+現在時間：%Y-%m-%d %H:%M'"
+          }
+        ]
+      }
+    ]
+  }
+}

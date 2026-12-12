@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(python3 ../bin/ticket.py:*)",
+      "Bash(python3 ../bin/verify.py:*)",
+      "Bash(python3 -I .claude/skills/social-reach/social.py:*)",
+      "Bash(python3 -I .claude/skills/zk-health/scripts/zk_health.py:*)",
+      "Bash(python ../bin/ticket.py:*)",
+      "Bash(python ../bin/verify.py:*)",
+      "Bash(python -I .claude/skills/social-reach/social.py:*)",
+      "Bash(python -I .claude/skills/zk-health/scripts/zk_health.py:*)",
+      "Bash(date)",
+      "Bash(date:*)",
+      "Bash(ls:*)",
+      "WebSearch",
+      "WebFetch"
+    ],
+    "additionalDirectories": [
+      "../工單"
+    ]
+  }
+}
